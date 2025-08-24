@@ -43,12 +43,7 @@ sudo bash scripts/monitoring_setup.sh
 - Jenkins pipeline green
 - Grafana dashboard visible
 
-### 7. Screenshots
-Put images in `docs/screenshots/`:
-- Jenkins success
-- Matrix-based security
-- HTTPS site in browser
-- Grafana dashboard
+  
 
 ---
 **End of Assignment Repo**
