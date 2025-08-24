@@ -1,0 +1,13 @@
+{
+  "name": "sample-node-app",
+  "version": "1.0.0",
+  "description": "Sample Node.js app for DevOps CI/CD assignment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node -e \"console.log('No tests yet')\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
